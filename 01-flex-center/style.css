@@ -1,0 +1,20 @@
+.first-div{
+    background-color: skyblue;
+    border: 5px solid darkblue;
+    padding: 50px;
+    margin: 30px;
+    display: flex;
+    justify-content: center;
+    width:150px;
+    
+}
+.inside-div{
+    background-color: lightcoral;
+    border: 7px solid brown;
+    padding: 5px;
+ 
+  
+}
+p{
+    font-weight: bold;
+}

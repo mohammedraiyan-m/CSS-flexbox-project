@@ -1,0 +1,33 @@
+
+ul{
+    list-style-type: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    gap: 8px;
+}
+.header{
+
+    background-color: lightpink;
+    display: flex;
+    padding: 8px;
+    align-items: center;
+    justify-content: space-between;
+    
+}  
+
+.logo{
+    font-size: 38px;
+    font-weight: bold;
+    color: tomato;
+    background-color: white;
+    padding: 3px 32px;
+}
+a{
+    font-size: 22px;
+    background-color: white;
+    padding: 8px;
+    text-decoration: none;
+}
+
+
